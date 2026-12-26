@@ -1,0 +1,17 @@
+/.aim/
+/.codex-relay/
+/.codex/
+/.cc-switch/
+/codex-relay.ps1
+/codex-relay.legacy.ps1
+*.bak-*
+.env
+.env.*
+!.env.example
+auth.json
+*.sqlite*
+*.db
+*.jsonl
+*.log
+*.key
+*.pem
