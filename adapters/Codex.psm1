@@ -61,6 +61,7 @@ function Initialize-CodexProfile {
             ('name = ' + (ConvertTo-TomlString $Profile.name)),
             ('base_url = ' + (ConvertTo-TomlString $options.baseUrl)),
             'wire_api = "responses"',
+            'capabilities.remote_compaction = "unsupported"',
             'requires_openai_auth = false',
             ('env_key = ' + (ConvertTo-TomlString $options.apiKeyEnv)),
             '',

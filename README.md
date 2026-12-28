@@ -39,6 +39,12 @@ codex-api
 
 If `--api-key-env` is omitted, the default is `AIM_<ACCOUNT_NAME>_API_KEY` (uppercase, with hyphens replaced by underscores). API keys are never part of the registration command or registry. The account's `config.toml` is created once and can be customized in its home directory.
 
+New custom API profiles use Codex's client-managed context compaction through the configured Responses API. If an existing profile reports `remote compaction v2 expected exactly one compaction output item`, open `.aim/homes/<account>/config.toml` and add or update this line in the existing `[model_providers.aim_custom]` section (or the provider section selected by `model_provider`), then restart Codex.
+
+```toml
+capabilities.remote_compaction = "unsupported"
+```
+
 ## Query and unregister
 
 ```powershell
